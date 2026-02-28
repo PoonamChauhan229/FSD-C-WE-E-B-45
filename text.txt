@@ -1,0 +1,47 @@
+js
+filename.js
+
+day1.js
+index.js
+script.js
+varaible.js
+
+
+declare a varaible
+var  >> concerns 
+later ES6
+let 
+const
+
+a=5
+var a=5
+var name="Poonam"
+var age=25
+
+Datatypes :
+define a value which you been assigned
+var a=5  --- 5 number
+var a=70.67 ----70.67 decimal number
+Check >> Datatypes >> typeOf()
+
+Primitive Datatypes >> store a single value
+-Number 
+-String
+-Boolean
+
+Composite Datatypes >>collection /complex data/ multiple
+Array:
+Reprsent [] >> [collection of data --- any datatype]
+["Hello World",24,true,"I am a programmer"]
+collection of hetrogenous datatype
+index >>0 1 2 3 4 5
+
+["Hello World",24,true,"I am a programmer",["yes","no],"React,JS,Node"]
+Object
+Trivial Datatypes
+null 
+undefined
+
+
+OPertors
+Arithmetical >>+ - * ** / %

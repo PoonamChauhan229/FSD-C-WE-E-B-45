@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rubicala UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#e9e4e8] min-h-screen flex items-center justify-center p-6">
+
+  <div class="bg-white w-full max-w-6xl rounded-2xl shadow-2xl p-6">
+
+    <!-- Header -->
+    <div class="flex flex-col gap-6">
+
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between">
+
+        <!-- Logo -->
+        <div class="text-yellow-400 font-bold text-xl bg-purple-800 px-3 py-1 rounded-full">
+          Ritu Kumar
+        </div>
+
+        <!-- Search -->
+        <div class="flex items-center w-1/2 border border-purple-300 rounded-lg overflow-hidden">
+          <input type="text"
+            placeholder="Search"
+            class="w-full px-4 py-2 outline-none text-sm" />
+          <div class="px-3 text-purple-600">🔍</div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="flex items-center gap-4">
+          <div class="text-purple-700 text-lg">🛍️</div>
+          <button class="border border-purple-600 text-purple-700 px-4 py-1.5 rounded-lg text-sm hover:bg-purple-50">
+            Login / Signup
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Navbar -->
+      <div class="flex justify-between text-purple-700 text-sm border-b pb-3">
+
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-purple-900">Skin Care</a>
+          <a href="#" class="hover:text-purple-900 font-semibold border-b-2 border-purple-600 pb-1">
+            Hair Care
+          </a>
+          <a href="#" class="hover:text-purple-900">Lip Make up</a>
+          <a href="#" class="hover:text-purple-900">Foundation</a>
+          <a href="#" class="hover:text-purple-900">Eye Make up</a>
+        </div>
+
+        <div class="flex gap-6">
+          <a href="#">Blogs</a>
+          <a href="#">Brands</a>
+          <a href="#">Offers</a>
+        </div>
+
+      </div>
+
+      <!-- Banner Section -->
+      <div class="grid grid-cols-2 gap-6 mt-4">
+
+        <!-- Left Card -->
+        <div class="bg-gradient-to-r from-pink-100 to-pink-200 rounded-xl p-6 flex items-center justify-between relative overflow-hidden">
+
+          <div>
+            <p class="text-sm text-gray-600 mb-2">LIPSTICK & LIP GLOSS</p>
+            <h2 class="text-4xl font-serif text-pink-600 mb-2">
+              the new!
+            </h2>
+            <p class="text-gray-700 text-sm max-w-xs">
+              Discover our totally innovative line
+            </p>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-14 h-28 bg-pink-400 rounded-full shadow-lg"></div>
+            <div class="w-14 h-28 bg-rose-400 rounded-full shadow-lg"></div>
+            <div class="w-14 h-28 bg-pink-500 rounded-full shadow-lg"></div>
+          </div>
+
+        </div>
+
+        <!-- Right Card -->
+        <div class="bg-gray-100 rounded-xl p-6 flex items-center justify-between relative">
+
+          <div>
+            <h2 class="text-4xl font-bold text-yellow-500 leading-tight">
+              CITRUS<br />POWER
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-20 h-20 bg-orange-400 rounded-full shadow-lg"></div>
+            <div class="w-14 h-32 bg-blue-200 rounded-lg shadow-lg"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Products Category -->
+      <div class="mt-10 text-center">
+        <h2 class="text-3xl font-semibold text-purple-800">
+          Products Category
+        </h2>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
